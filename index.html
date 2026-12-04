@@ -2,13 +2,13 @@
 Requirements
 [  yes] <div> and <span>
 [ yes ] border:, margin:, and padding: 
-[  ] Three Images
+[ yes ] Three Images
 
 Select TWO Additional Features to Add  
 [ no ] Feature 1 - Flexbox
 [ no ] Feature 2 - Flip Card
 [ no ] Feature 3 - Animation
-[ no ] Feature 4 - Linear Gradient
+[ yes ] Feature 4 - Linear Gradient
 [ no ] Feature 5 - Use <details> and <summary>
 -->
 
@@ -36,10 +36,13 @@ color:rgb(230, 140, 218);
   font-family: cursive;
  }
 
-.photo-gallery {
-  background:rgb(226, 169, 188)
+img {
+  background:rgb(226, 169, 188);
+border: 10px solid;
+  border-image-slice: 1;
+  border-width: 5px;
+  border-image-source: linear-gradient(to left, #50d5df, #e271b9);
 }
-
 .photo{
   width:400px;
   margin:40px;
@@ -67,7 +70,15 @@ body{
   background-image:
  url("https://www.moma.org/media/W1siZiIsIjU0ODUzOSJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDIwMDB4MjAwMFx1MDAzZSJdXQ.jpg");
 }
+#art{
+  display:flex;
+  justify-content: center;
+  flex-wrap:wrap;
 
+}
+#art img{
+margin:50px
+}
   </style>
 </head>
 <body >
@@ -77,10 +88,27 @@ body{
     <h1>My Favorite Pieces About Light</h1>
 <p>
   <span class="warmth">
-My recent art has been
+My recent art has been focused on the way bodies carry light, so this website is filled
+ with some pieces that I feel best represent my exploration of light and color within paintings/drawings. 
   </span>
+  <div id="art">
+<img
+src="https://mail.google.com/mail/u/0/?ui=2&ik=0df83a4e3f&attid=0.4&permmsgid=msg-a:r-7038879082710051005&th=1a23eaa119af5017&view=fimg&fur=ip&permmsgid=msg-a:r-7038879082710051005&sz=s0-l75-ft&attbid=ANGjdJ9p0FCX9vxOeXJ4GuXIfusiUlvm3R-bakbZkFPdH92ZwSZ86-A7M5emKiacKgRg8WfWPPyujTROnQkkx6iqCZYG67oSrassOJ44NC7RVq8U9iD89ql3_CouBsg&disp=emb&realattid=ii_mx8axfqt4&zw" width="700px">
+<img
+src="https://mail.google.com/mail/u/0/?ui=2&ik=0df83a4e3f&attid=0.5&permmsgid=msg-a:r-7038879082710051005&th=1a23eaa119af5017&view=fimg&fur=ip&permmsgid=msg-a:r-7038879082710051005&sz=s0-l75-ft&attbid=ANGjdJ_DZoUURkklBB-FFY2HLn4tAapkc70XD_7yTwOOunOPuCqGBfDXwUr0I2Zkzw7cdM9ogB8eDwdcDwn43JMbDM4Jovfdx7zRLwEUjudfoQ9A4UwsJBOifdzTV5Q&disp=emb&realattid=ii_mx8aydrt4&zw" width="700px">
+<img
+src="https://mail.google.com/mail/u/0/?ui=2&ik=0df83a4e3f&attid=0.1&permmsgid=msg-a:r-7038879082710051005&th=1a23eaa119af5017&view=fimg&fur=ip&permmsgid=msg-a:r-7038879082710051005&sz=s0-l75-ft&attbid=ANGjdJ8qeFJzflowLSmKQhP8qaaMHp0TvYwUS03kE7cWuseoJB7SHCcvviPZKdwPqYjVMLjRXPKHAgR7raoWCXP9TJ9pUObbWyK7IaT51Nq75lh4wZHskqUv-cCavN8&disp=emb&realattid=ii_mx8at7et0&zw" width="700px">
+<img
+src=https://mail.google.com/mail/u/0/?ui=2&ik=0df83a4e3f&attid=0.6&permmsgid=msg-a:r-7038879082710051005&th=1a23eaa119af5017&view=fimg&fur=ip&permmsgid=msg-a:r-7038879082710051005&sz=s0-l75-ft&attbid=ANGjdJ_Q1OqDzeAtZsSAoEQXuMpJaW7aAS68zmMNrYCM3ajh4R39la8DHTsDCdAhf3OAHu8LpcmSmKGbt9ki4hQ7zbsTtBiiSoaukAyw06ucZB8mgMmFd0DQfPWFDWo&disp=emb&realattid=ii_mx8az4cy5&zw" width="1500px">
+<img
+src=https://mail.google.com/mail/u/0/?ui=2&ik=0df83a4e3f&attid=0.3&permmsgid=msg-a:r-7038879082710051005&th=1a23eaa119af5017&view=fimg&fur=ip&permmsgid=msg-a:r-7038879082710051005&sz=s0-l75-ft&attbid=ANGjdJ8J5Ni8T2mRd_Kahwe9zcJcQNEWUqiYLk8HovWf0vqWLYtHNasoeZDva-pYuyQ4fMNrl80HgEfQB6tA1wIRgp21DrdQ6TiDcqV5CiCnT8JOP73386iCcH5Y5Ps&disp=emb&realattid=ii_mx8atws92&zw" width="700px" height="550px">
+<img
+src="https://mail.google.com/mail/u/0/?ui=2&ik=0df83a4e3f&attid=0.2&permmsgid=msg-a:r-7038879082710051005&th=1a23eaa119af5017&view=fimg&fur=ip&permmsgid=msg-a:r-7038879082710051005&sz=s0-l75-ft&attbid=ANGjdJ_o3kYFshZS7Ke0wUy5Kl9l1LZxcafJA2gHW_-KipXdgXOybYJuPBaxMqCOc1bdGgR7w-j5qiClXJSPxEyBlfIqTnqOYTBPVZcyJYWPA4jt6TrpoKjfWjD-fws&disp=emb&realattid=ii_mx8atfkk1&zw" width="700px">
+<img
+src=https://mail.google.com/mail/u/0/?ui=2&ik=0df83a4e3f&attid=0.7&permmsgid=msg-a:r-7038879082710051005&th=1a23eaa119af5017&view=fimg&fur=ip&permmsgid=msg-a:r-7038879082710051005&sz=s0-l75-ft&attbid=ANGjdJ9gpNbbVdXs8vN19HZ4MTZY19GtckDK1PKTYEv9WlQNJ39flnVOU0jPdmbBBJ9ltufWXAMkuGcPWVIVGufzcVZIyk57-RlwW58kcdniX8WI_mYKLXiB746C7-8&disp=emb&realattid=ii_mx8azkt86&zw" width="700px">
 
 </p>
+</div>
   </div>
 </body>
 </html>
